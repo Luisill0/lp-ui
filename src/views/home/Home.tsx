@@ -1,0 +1,9 @@
+const Home = () => {
+    return (
+        <div className="px-5 py-3 font-light">
+            <p className="text-5xl">Welcome to my site</p>
+        </div>
+    )
+}
+
+export default Home;
